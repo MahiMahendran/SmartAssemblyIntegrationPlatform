@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: AI_Chat_Assembly
+
+server:
+  port: 8085
+
